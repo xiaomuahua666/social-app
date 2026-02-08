@@ -7,6 +7,7 @@ import {SafeAreaProvider} from 'react-native-safe-area-context'
 import {msg} from '@lingui/macro'
 import {useLingui} from '@lingui/react'
 import * as Sentry from '@sentry/react-native'
+import {Analytics} from '@vercel/analytics/react'
 
 import {QueryProvider} from '#/lib/react-query'
 import {ThemeProvider} from '#/lib/ThemeContext'
@@ -216,6 +217,7 @@ function App() {
                           <PortalProvider>
                             <StarterPackProvider>
                               <InnerApp />
+                              <Analytics />
                             </StarterPackProvider>
                           </PortalProvider>
                         </LightboxStateProvider>
